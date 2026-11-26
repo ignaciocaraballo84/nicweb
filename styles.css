@@ -1256,3 +1256,22 @@ body.home-web { --web-ink:#11120f; --web-paper:#f2f1eb; --web-lime:#d2f15a; --we
 .home-web .digital-menu-item { display:flex; justify-content:space-between; gap:.35rem; padding-bottom:.3rem; border-bottom:1px solid rgba(255,255,255,.16); color:#e7e7df; font-size:clamp(.43rem,.65vw,.61rem); }
 .home-web .digital-menu-item b { flex:none; color:#d2f15a; font-size:.94em; }
 .home-web .menu-art-footer { margin-top:auto; color:#a7a99e; font-size:.42rem; }
+.home-web .web-hero .web-eyebrow { animation:web-rise .65s ease both; }
+.home-web .web-hero h1 { animation:web-rise .8s .08s ease both; }
+.home-web .web-hero-bottom { animation:web-rise .8s .18s ease both; }
+@keyframes web-rise { from { opacity:0; transform:translateY(18px); } to { opacity:1; transform:translateY(0); } }
+.home-web .web-service { transition:background-color .25s, padding .25s; }
+.home-web .web-service:hover { background:rgba(113,135,44,.07); padding-left:.65rem; padding-right:.65rem; }
+.home-web .web-project { transition:transform .35s ease; }
+.home-web .web-project:hover { transform:translateY(-5px); }
+.home-web .project-screen { transition:filter .35s ease; }
+.home-web .web-project:hover .project-screen { filter:saturate(1.12); }
+.home-web .web-extra-card { transition:transform .3s ease, box-shadow .3s ease; }
+.home-web .web-extra-card:hover { transform:translateY(-4px); box-shadow:0 16px 38px rgba(17,18,15,.14); }
+.home-web .orbit-one { animation:web-orbit 32s linear infinite; }
+.home-web .orbit-two { animation:web-orbit 24s linear infinite reverse; }
+@keyframes web-orbit { to { transform:rotate(360deg); } }
+@media(prefers-reduced-motion:reduce) {
+  .home-web .web-hero .web-eyebrow,.home-web .web-hero h1,.home-web .web-hero-bottom,.home-web .orbit-one,.home-web .orbit-two { animation:none; }
+  .home-web .web-service:hover,.home-web .web-project:hover,.home-web .web-extra-card:hover { transform:none; padding-left:.3rem; padding-right:.3rem; }
+}

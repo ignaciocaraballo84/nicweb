@@ -22,10 +22,10 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   const revealItems = document.querySelectorAll(
-    '.reveal, .service-card, .detail-card, .about-grid > *, .contact-grid > *'
+    '.reveal, .service-card, .detail-card, .about-grid > *, .contact-grid > *, .home-web .web-service, .home-web .web-project, .home-web .web-extra-card, .home-web .web-feature-grid > *'
   );
   const staggeredGroups = document.querySelectorAll(
-    '.cards-grid, .about-grid, .contact-grid'
+    '.cards-grid, .about-grid, .contact-grid, .home-web .web-services, .home-web .web-projects, .home-web .web-extra-cards, .home-web .web-feature-grid'
   );
 
   staggeredGroups.forEach((group) => {
