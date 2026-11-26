@@ -3,290 +3,106 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Servicios Informáticos | Diseño Gráfico y Web</title>
-    <meta
-      name="description"
-      content="Ofrezco servicios de diseño gráfico, diseño web y soporte informático para negocios, emprendimientos y personas que necesitan presencia digital sólida."
-    />
+    <meta name="theme-color" content="#11120f" />
+    <title>NicWeb | Diseño web que impulsa tu negocio</title>
+    <meta name="description" content="Diseño web, logos y flyers para negocios y emprendimientos. Páginas profesionales, rápidas y adaptadas a celulares." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
   </head>
-  <body id="top">
+  <body id="top" class="home-web">
     <header class="header">
       <div class="container nav">
-        <a href="#top" class="logo">Nic<span>Web</span></a>
-
-        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-
-        <nav class="nav-links">
-          <a href="#top">Inicio</a>
-          <a href="#servicios">Servicios</a>
-          <a href="#portfolio">Portfolio</a>
-          <a href="#about">Nosotros</a>
-          <a href="#contacto">Contacto</a>
-          <a href="acceso.html" class="btn-client">Soy Cliente</a>
+        <a href="#top" class="logo" aria-label="NicWeb, inicio">nic<span>web.</span></a>
+        <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+        <nav class="nav-links" aria-label="Navegación principal">
+          <a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#proceso">Proceso</a><a href="#soluciones-extra">Otros diseños</a><a href="#contacto" class="nav-cta">Hablemos <span>↗</span></a>
         </nav>
       </div>
     </header>
 
     <main>
-      <section class="hero">
-        <div class="hero-carousel" role="region" aria-roledescription="carrusel" aria-label="Nuestros servicios">
-          <div class="carousel-slides">
-            <a class="carousel-slide active" href="#servicios" aria-label="Conocé nuestro servicio de diseño gráfico" aria-roledescription="diapositiva">
-              <img
-                src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=2000&q=85"
-                alt=""
-              />
-              <h2 class="carousel-title">
-                Tu negocio merece una presencia digital
-                <span>que se destaque.</span>
-              </h2>
-            </a>
-            <a class="carousel-slide" href="#servicios" aria-label="Conocé nuestro servicio de diseño web" aria-roledescription="diapositiva" aria-hidden="true" tabindex="-1">
-              <img
-                src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=2000&q=85"
-                alt=""
-              />
-              <h2 class="carousel-title">
-                Tu negocio merece una presencia digital
-                <span>que se destaque.</span>
-              </h2>
-            </a>
-            <a class="carousel-slide" href="soporte-tecnico.html" aria-label="Conocé nuestro servicio de soporte técnico" aria-roledescription="diapositiva" aria-hidden="true" tabindex="-1">
-              <img
-                src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=2000&q=85"
-                alt=""
-              />
-              <h2 class="carousel-title">
-                Tu negocio merece una presencia digital
-                <span>que se destaque.</span>
-              </h2>
-            </a>
+      <section class="web-hero">
+        <div class="web-hero-grid" aria-hidden="true"></div>
+        <div class="container web-hero-inner">
+          <div class="web-eyebrow"><span></span> DISEÑO Y DESARROLLO WEB · ARGENTINA</div>
+          <h1>Tu próximo cliente<br />te está <em>buscando.</em></h1>
+          <div class="web-hero-bottom">
+            <p>Diseñamos páginas web claras, rápidas y hechas para convertir visitas en consultas para tu negocio.</p>
+            <a class="web-button" href="#contacto">Hablemos de tu proyecto <span>↗</span></a>
           </div>
-          <button class="carousel-arrow carousel-prev" type="button" aria-label="Servicio anterior">‹</button>
-          <button class="carousel-arrow carousel-next" type="button" aria-label="Servicio siguiente">›</button>
-          <div class="carousel-dots" aria-label="Elegir servicio">
-            <button class="carousel-dot active" type="button" aria-label="Mostrar diseño gráfico" aria-current="true"></button>
-            <button class="carousel-dot" type="button" aria-label="Mostrar diseño web"></button>
-            <button class="carousel-dot" type="button" aria-label="Mostrar soporte técnico"></button>
-          </div>
+          <div class="web-hero-note"><span>01 / 03</span><span>ESTRATEGIA · DISEÑO · DESARROLLO</span><span>DESLIZÁ PARA EXPLORAR ↓</span></div>
         </div>
-        <div class="container hero-intro">
-          <p class="hero-text">
-            Diseño gráfico, páginas web y soporte técnico para empresas,
-            emprendimientos y personas que quieren crecer con confianza.
-          </p>
-        </div>
-        <div class="container hero-grid">
-          <div class="hero-content">
-            <p class="badge">Diseño web | Diseño gráfico | Soporte informático</p>
-            <div class="reasons-box hero-reasons">
-              <h3>¿Por qué elegirnos?</h3>
-              <ul>
-                <li>Atención personalizada.</li>
-                <li>Soluciones a medida.</li>
-                <li>Diseño moderno y profesional.</li>
-                <li>Soporte técnico confiable.</li>
-                <li>Un solo lugar para resolver todas tus necesidades digitales.</li>
-              </ul>
-            </div>
-            <div class="hero-actions">
-              <a href="#contacto" class="btn btn-primary">Solicitar presupuesto</a>
-              <a href="#servicios" class="btn btn-secondary">Ver servicios</a>
-            </div>
-          </div>
-
-          <div class="hero-card">
-            <div class="mini-card">
-              <span>⚡</span>
-              <div>
-                <strong>Atención rápida</strong>
-                <small>Respuesta ágil y personalizada</small>
-              </div>
-            </div>
-            <div class="mini-card">
-              <span>🎨</span>
-              <div>
-                <strong>Identidad visual</strong>
-                <small>Diseños claros y atractivos</small>
-              </div>
-            </div>
-            <div class="mini-card">
-              <span>🛠️</span>
-              <div>
-                <strong>Soporte técnico</strong>
-                <small>Soluciones reales y eficientes</small>
-              </div>
-            </div>
-          </div>
-        </div>
+        <div class="web-hero-image" role="img" aria-label="Diseño de una página web en una computadora portátil"></div>
       </section>
 
-      <section id="servicios" class="services section reveal">
+      <section class="web-intro section" id="servicios">
         <div class="container">
-          <div class="section-title">
-            <h1>Servicios</h1>
-            <p class="section-note">
-              Cada servicio puede contratarse de forma individual o combinados,
-              según el objetivo de tu proyecto.
-            </p>
-          </div>
-
-          <div class="cards-grid">
-            <article class="service-card">
-              <img
-                class="service-image"
-                src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=900&q=80"
-                alt="Muestras de color y trabajo de diseño gráfico"
-              />
-              <div class="icon">🎨</div>
-              <h3>Diseño gráfico</h3>
-              <span class="service-tag">Se puede contratar por separado</span>
-              <p>
-                Creación de piezas visuales para marcas, redes sociales, flyers,
-                logotipos y material promocional con estética moderna.
-              </p>
-            </article>
-
-            <article class="service-card">
-              <img
-                class="service-image"
-                src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=900&q=80"
-                alt="Diseño de páginas web en una pantalla"
-              />
-              <div class="icon">🌐</div>
-              <h3>Diseño web</h3>
-              <span class="service-tag">Ideal para un proyecto puntual</span>
-              <p>
-                Páginas web atractivas, funcionales y adaptables a móviles, con
-                enfoque en experiencia del usuario y conversión.
-              </p>
-            </article>
-
-            <article class="service-card">
-              <img
-                class="service-image"
-                src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=900&q=80"
-                alt="Reparación de computadora y componentes"
-              />
-              <div class="icon">💻</div>
-              <h3>Soporte informático</h3>
-              <span class="service-tag">Servicio de asistencia individual</span>
-              <p>
-                Solución de problemas técnicos, mantenimiento de equipos,
-                configuración de software y apoyo en tareas diarias.
-              </p>
-              <a href="soporte-tecnico.html" class="btn btn-secondary">Más detalles</a>
-            </article>
+          <p class="web-kicker">SOLUCIONES DIGITALES A MEDIDA</p>
+          <div class="web-intro-heading"><h2>Una web pensada<br />para hacerte <em>crecer.</em></h2><p>Tu sitio es mucho más que una tarjeta de presentación. Es el lugar donde tu marca cuenta su historia, genera confianza y convierte oportunidades en clientes.</p></div>
+          <div class="web-services">
+            <article class="web-service"><span class="web-index">01</span><div><h3>Diseño web</h3><p>Una experiencia visual alineada a tu marca, simple de recorrer y pensada para tus clientes.</p></div><span class="web-service-arrow">↗</span></article>
+            <article class="web-service"><span class="web-index">02</span><div><h3>Desarrollo a medida</h3><p>Un sitio ágil, adaptable a celulares y construido con lo que tu proyecto necesita.</p></div><span class="web-service-arrow">↗</span></article>
+            <article class="web-service"><span class="web-index">03</span><div><h3>Landing pages</h3><p>Páginas enfocadas en una propuesta concreta para impulsar consultas y campañas.</p></div><span class="web-service-arrow">↗</span></article>
+            <article class="web-service"><span class="web-index">04</span><div><h3>Rediseño web</h3><p>Actualizamos tu presencia online para que refleje todo lo que tu negocio es hoy.</p></div><span class="web-service-arrow">↗</span></article>
+            <article class="web-service"><span class="web-index">05</span><div><h3>Diseño de logos</h3><p>Creamos una identidad visual clara y reconocible para que tu marca deje una buena primera impresión.</p></div><span class="web-service-arrow">↗</span></article>
+            <article class="web-service"><span class="web-index">06</span><div><h3>Diseño de flyers</h3><p>Piezas gráficas para comunicar promociones, eventos y novedades en redes o medios impresos.</p></div><span class="web-service-arrow">↗</span></article>
+            <article class="web-service"><span class="web-index">07</span><div><h3><a class="service-jump" href="#soluciones-extra">Invitaciones virtuales</a></h3><p>Diseños personalizados para casamientos, cumpleaños, bautismos y otros momentos especiales.</p></div><a class="web-service-arrow" href="#soluciones-extra" aria-label="Ver invitaciones virtuales">↗</a></article>
           </div>
         </div>
       </section>
 
-      <section id="about" class="about section reveal">
-        <div class="container about-grid">
-          <div class="about-visual">
-            <img
-              src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80"
-              alt="Equipo trabajando en soluciones digitales"
-            />
-          </div>
-
-          <div>
-            <h1>Nosotros</h1>
-            <h2>Soluciones digitales integrales para crecer con confianza.</h2>
-            <div class="about-text">
-              <p>
-                En <strong>NICWEB</strong> nos especializamos en brindar soluciones
-                digitales integrales para emprendedores, comercios, profesionales y
-                empresas.
-              </p>
-              <p>
-                Combinamos <strong>diseño web</strong>, <strong>diseño gráfico</strong>
-                y <strong>soporte informático</strong> para ofrecer un servicio
-                completo, adaptado a las necesidades de cada cliente.
-              </p>
-              <p>
-                Podés contratar cualquiera de nuestros servicios de forma
-                independiente o integrarlos en un mismo proyecto, logrando una
-                imagen profesional, una presencia online sólida y el respaldo
-                técnico necesario para que tu negocio siga creciendo.
-              </p>
-              <p>
-                Nuestro compromiso es ofrecer un trabajo personalizado, atención
-                cercana y soluciones de calidad, cuidando cada detalle desde la
-                idea inicial hasta la implementación final.
-              </p>
-            </div>
-          </div>
+      <section class="web-feature section" id="proceso">
+        <div class="container web-feature-grid">
+          <div class="web-feature-visual"><div class="web-orbit orbit-one"></div><div class="web-orbit orbit-two"></div><div class="web-feature-mark">N<span>.</span></div><span class="web-visual-label">DISEÑADO CON INTENCIÓN</span></div>
+          <div class="web-feature-copy"><p class="web-kicker">MENOS VUELTAS. MEJORES RESULTADOS.</p><h2>Diseño que se ve bien.<br /><em>Y funciona mejor.</em></h2><p>Cada decisión tiene un propósito: comunicar mejor, facilitar el recorrido y ayudar a que tus visitantes den el siguiente paso.</p><ul><li><span>↗</span> Adaptada a celulares y tablets</li><li><span>↗</span> Navegación simple e intuitiva</li><li><span>↗</span> Rendimiento rápido y confiable</li><li><span>↗</span> Lista para acompañar tu crecimiento</li></ul><a class="web-text-link" href="#contacto">Conocé cómo trabajamos <span>↗</span></a></div>
         </div>
       </section>
 
-      <section id="contacto" class="contact section reveal">
-        <div class="container contact-grid">
-          <div>
-            <p class="badge">Contacto</p>
-            <h2>Hablemos de tu proyecto</h2>
-            <p>
-              Si necesitas un logo, una página web o ayuda técnica, puedes
-              enviarme tu consulta y te responderé con una propuesta clara.
-            </p>
+      <section class="web-work section" id="proyectos">
+        <div class="container"><div class="web-work-heading"><div><p class="web-kicker">TRABAJO DIGITAL, HECHO A MEDIDA</p><h2>Ideas que toman<br /><em>forma online.</em></h2></div><p>Cada proyecto empieza por entender el negocio y termina en una web creada para representarlo.</p></div>
+          <div class="web-projects">
+            <article class="web-project project-one"><div class="project-screen screen-one"><div class="mock-nav"><b>CASA NORTE</b><span>ESPACIOS QUE INSPIRAN</span></div><div class="mock-copy"><small>DISEÑO · INTERIORISMO</small><strong>Un lugar<br />para sentirte<br /><i>en casa.</i></strong><span class="mock-pill">DESCUBRÍ EL ESTUDIO ↗</span></div></div><div class="project-caption"><div><h3>Casa Norte</h3><p>Web institucional · Diseño adaptable</p></div><span>↗</span></div></article>
+            <article class="web-project project-two"><div class="project-screen screen-two"><div class="mock-nav"><b>FORMA / ESTUDIO</b><span>OBJETOS PARA TODOS LOS DÍAS</span></div><div class="mock-copy"><small>COLECCIÓN 2026</small><strong>Menos,<br />pero <i>mejor.</i></strong><span class="mock-pill">EXPLORAR COLECCIÓN ↗</span></div></div><div class="project-caption"><div><h3>Forma Estudio</h3><p>Landing page · Identidad digital</p></div><span>↗</span></div></article>
           </div>
-
-          <form class="contact-form" data-whatsapp="5491166603144">
-            <label>
-              Nombre
-              <input type="text" name="nombre" placeholder="Tu nombre" required />
-            </label>
-            <label>
-              Email
-              <input type="email" name="email" placeholder="tuemail@ejemplo.com" required />
-            </label>
-            <label>
-              Mensaje
-              <textarea name="mensaje" placeholder="Cuéntame qué necesitas" rows="5" required></textarea>
-            </label>
-            <button type="submit" class="btn btn-primary">Enviar por WhatsApp</button>
-          </form>
+          <p class="web-work-footnote">Propuestas conceptuales de diseño web · NicWeb</p>
         </div>
       </section>
+
+      <section class="web-extras section" id="soluciones-extra">
+        <div class="container">
+          <h2 class="web-extras-title">Otros diseños</h2>
+
+          <div class="web-extra-cards">
+            <article class="web-extra-card extra-menu">
+              <div class="extra-art menu-art" aria-hidden="true">
+                <div class="digital-menu-top"><span class="menu-art-label">CARTA DIGITAL · DEMO</span><span class="menu-menu-icon">☰</span></div>
+                <div class="digital-menu-brand"><span class="digital-menu-mark">N.</span><span>CASA · CAFÉ</span></div>
+                <div class="digital-menu-title">Algo rico<br /><em>te espera.</em></div>
+                <div class="digital-menu-list">
+                  <div class="digital-menu-category">PARA TOMAR</div>
+                  <div class="digital-menu-item"><span>Limonada de estación</span><b>$ 4.500</b></div>
+                  <div class="digital-menu-item"><span>Café de especialidad</span><b>$ 3.800</b></div>
+                  <div class="digital-menu-category">PARA DISFRUTAR</div>
+                  <div class="digital-menu-item"><span>Brunch de la casa</span><b>$ 9.800</b></div>
+                </div>
+                <span class="menu-art-footer">EJEMPLO VISUAL · CONTENIDO ILUSTRATIVO</span>
+              </div>
+              <div class="extra-card-copy"><p class="web-kicker">PARA BARES Y RESTAURANTES</p><h3>Menús digitales<br />y pedidos de bebidas.</h3><p>Una carta digital fácil de consultar desde el celular para mostrar tus opciones y ayudar a que tus clientes hagan sus pedidos.</p><a href="https://wa.me/5491166603144?text=Hola%20NicWeb%2C%20quiero%20consultar%20por%20un%20menu%20digital%20para%20mi%20negocio." target="_blank" rel="noopener noreferrer">Consultar por menú digital <span>↗</span></a></div>
+            </article>
+            <article class="web-extra-card extra-invites">
+              <div class="extra-art invite-art" aria-hidden="true"><span class="invite-art-overline">TENEMOS ALGO QUE CELEBRAR</span><span class="invite-art-title">Una fecha<br />para <i>recordar.</i></span><span class="invite-art-footer">INVITACIÓN VIRTUAL · HECHA PARA VOS</span></div>
+              <div class="extra-card-copy"><p class="web-kicker">PARA CELEBRAR A TU MANERA</p><h3>Invitaciones virtuales<br />personalizadas.</h3><p>Diseños para casamientos, cumpleaños, bautismos y otras ocasiones especiales, con todos los detalles de tu evento.</p><a href="https://wa.me/5491166603144?text=Hola%20NicWeb%2C%20quiero%20consultar%20por%20una%20invitacion%20virtual." target="_blank" rel="noopener noreferrer">Consultar por invitaciones <span>↗</span></a></div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="web-cta section" id="contacto"><div class="container web-cta-inner"><p class="web-kicker">¿TENÉS UN PROYECTO EN MENTE?</p><h2>Hagamos una web<br />que <em>abra puertas.</em></h2><p>Contame qué necesitás y te ayudo a encontrar el mejor camino para tu negocio.</p><a class="web-button web-button-dark" href="https://wa.me/5491166603144?text=Hola%20NicWeb%2C%20quiero%20consultar%20por%20un%20proyecto%20web." target="_blank" rel="noopener noreferrer">Empezar una conversación <span>↗</span></a></div></section>
     </main>
 
-    <a
-      class="whatsapp-float"
-      href="https://wa.me/1166603144"
-      target="_blank"
-      rel="noopener noreferrer"
-      aria-label="Contactar por WhatsApp"
-    >
-      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-        <path
-          d="M12.04 2C6.58 2 2.15 6.36 2.15 11.76c0 2.07.63 4.08 1.72 5.77L2 22l4.66-1.52a9.69 9.69 0 0 0 5.38 1.52h.01c5.46 0 9.89-4.36 9.89-9.76S17.5 2 12.04 2Zm0 17.7a7.94 7.94 0 0 1-4.04-1.09l-.29-.17-2.76.9 1-2.69-.18-.28a7.94 7.94 0 0 1-1.36-4.47c0-4.4 3.58-7.98 7.99-7.98 2.13 0 4.14.83 5.64 2.34a7.94 7.94 0 0 1 2.3 5.64c0 4.4-3.58 7.98-7.98 7.98Zm4.38-5.98c-.24-.12-1.42-.7-1.64-.78-.22-.08-.38-.12-.54.12-.17.24-.65.78-.8.94-.15.17-.3.19-.54.06-.24-.12-1.02-.38-1.94-1.2-.72-.64-1.21-1.43-1.35-1.67-.15-.24-.01-.37.1-.49.11-.11.24-.3.36-.45.12-.15.16-.26.24-.43.08-.17.04-.32-.02-.44-.06-.12-.54-1.31-.74-1.79-.19-.46-.39-.4-.54-.4h-.46c-.16 0-.42.06-.64.3-.22.24-.85.84-.85 2.06s.87 2.39.99 2.55c.12.17 1.69 2.58 4.09 3.61.57.25 1.02.4 1.37.51.57.18 1.09.16 1.5.1.46-.07 1.42-.58 1.62-.14.2.44.22.78.15 1.05-.14.63-.4.93-.8 1.34-.34.34-.78.7-1.41 1.2-.22.16-.49.24-.78.17h-.02Z"
-        />
-      </svg>
-    </a>
-
-    <footer class="footer">
-      <div class="container footer-content">
-        <div>
-          <p class="footer-brand">Nic<span>Web</span></p>
-          <p>© <span id="year"></span> NicWeb. Todos los derechos reservados.</p>
-        </div>
-        <a href="#top" class="home-link" aria-label="Volver al inicio">
-          <span>🏠</span>
-        </a>
-      </div>
-    </footer>
-
+    <footer class="footer web-footer"><div class="container footer-content"><div><a href="#top" class="logo">nic<span>web.</span></a><p>Diseño web, logos y flyers para ideas que quieren crecer.</p><p>© <span id="year"></span> NicWeb. Todos los derechos reservados.</p></div><a href="#top" class="home-link" aria-label="Volver al inicio">↑</a></div></footer>
+    <a class="whatsapp-float" href="https://wa.me/5491166603144" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.15 6.36 2.15 11.76c0 2.07.63 4.08 1.72 5.77L2 22l4.66-1.52a9.69 9.69 0 0 0 5.38 1.52h.01c5.46 0 9.89-4.36 9.89-9.76S17.5 2 12.04 2Zm0 17.7a7.94 7.94 0 0 1-4.04-1.09l-.29-.17-2.76.9 1-2.69-.18-.28a7.94 7.94 0 0 1-1.36-4.47c0-4.4 3.58-7.98 7.99-7.98 2.13 0 4.14.83 5.64 2.34a7.94 7.94 0 0 1 2.3 5.64c0 4.4-3.58 7.98-7.98 7.98Zm4.38-5.98c-.24-.12-1.42-.7-1.64-.78-.22-.08-.38-.12-.54.12-.17.24-.65.78-.8.94-.15.17-.3.19-.54.06-.24-.12-1.02-.38-1.94-1.2-.72-.64-1.21-1.43-1.35-1.67-.15-.24-.01-.37.1-.49.11-.11.24-.3.36-.45.12-.15.16-.26.24-.43.08-.17.04-.32-.02-.44-.06-.12-.54-1.31-.74-1.79-.19-.46-.39-.4-.54-.4h-.46c-.16 0-.42.06-.64.3-.22.24-.85.84-.85 2.06s.87 2.39.99 2.55c.12.17 1.69 2.58 4.09 3.61.57.25 1.02.4 1.37.51.57.18 1.09.16 1.5.1.46-.07 1.42-.58 1.62-.14.2.44.22.78.15 1.05-.14.63-.4.93-.8 1.34-.34.34-.78.7-1.41 1.2-.22.16-.49.24-.78.17h-.02Z" /></svg></a>
     <script src="script.js"></script>
   </body>
 </html>
