@@ -1275,3 +1275,6 @@ body.home-web { --web-ink:#11120f; --web-paper:#f2f1eb; --web-lime:#d2f15a; --we
   .home-web .web-hero .web-eyebrow,.home-web .web-hero h1,.home-web .web-hero-bottom,.home-web .orbit-one,.home-web .orbit-two { animation:none; }
   .home-web .web-service:hover,.home-web .web-project:hover,.home-web .web-extra-card:hover { transform:none; padding-left:.3rem; padding-right:.3rem; }
 }
+
+.home-web .menu-art-link { text-decoration:none; transition:filter .2s; }
+.home-web .menu-art-link:hover { filter:brightness(1.12); }
